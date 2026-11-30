@@ -56,6 +56,10 @@
       "titulo": "Homicidios en accidentes de tránsito",
       "grupo": "Seguridad y convivencia"
     },
+    "delincuencia_delitos_sexuales": {
+      "titulo": "Delitos sexuales",
+      "grupo": "Seguridad y convivencia"
+    },
     "infraestructura_poi": {
       "titulo": "Puntos de interés urbanos",
       "grupo": "Infraestructura"
