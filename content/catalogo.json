@@ -60,6 +60,10 @@
       "titulo": "Delitos sexuales",
       "grupo": "Seguridad y convivencia"
     },
+    "delincuencia_violencia_intrafamiliar": {
+      "titulo": "Violencia intrafamiliar",
+      "grupo": "Seguridad y convivencia"
+    },
     "infraestructura_poi": {
       "titulo": "Puntos de interés urbanos",
       "grupo": "Infraestructura"
