@@ -64,6 +64,10 @@
       "titulo": "Violencia intrafamiliar",
       "grupo": "Seguridad y convivencia"
     },
+    "delincuencia_extorsion": {
+      "titulo": "Extorsión",
+      "grupo": "Seguridad y convivencia"
+    },
     "infraestructura_poi": {
       "titulo": "Puntos de interés urbanos",
       "grupo": "Infraestructura"
